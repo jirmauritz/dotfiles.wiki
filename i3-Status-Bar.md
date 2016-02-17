@@ -1,5 +1,3 @@
-i3 Status Bar
-=============
 - keeping all configuration files in `~/.i3`
 - all additional scripts for status information in `~/.i3/bar
 
