@@ -1,0 +1,1 @@
+Wiki serves like an arch installation and customization guide.
