@@ -1,6 +1,7 @@
 ## Installation
 
 * [[Preparation]]
+* [[GPG]]
 
 ## Customization
 
