@@ -2,6 +2,7 @@
 
 * [[Preparation]]
 * [[GPG]]
+* [[Python]]
 
 ## Customization
 
