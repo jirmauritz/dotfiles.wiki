@@ -4,7 +4,7 @@
 i3 blocks
 ---------
 - installation: `yaourt -S i3blocks`
-- all i3 scripts are in /usr/lib/i3blocks/
+- all i3 blocks scripts (battery, CPU, Memory...) are in /usr/lib/i3blocks/
 - great page to follow: http://kumarcode.com/Colorful-i3/
  - to have a cool icons, it is necessary to download fonts from the latter webpage
  - necessary to compile the mail.sh script, because otherwise the password would be visible
