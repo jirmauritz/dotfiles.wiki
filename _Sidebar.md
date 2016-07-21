@@ -7,3 +7,4 @@
 ## Customization
 
 * [[i3 Status Bar]]
+* [[Bluetooth Headset]]
